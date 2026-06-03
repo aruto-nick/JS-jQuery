@@ -7,7 +7,29 @@
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>  <script>
   $(function(){
     // ここに処理を記述
-    
+    let button1 = document.getElementById("button1");
+    let button2 = document.getElementById("button2");
+    let button3 = document.getElementById("button3");
+
+    button1.addEventListener("click",() => {
+      button1.classList.add("red");
+      button2.classList.remove("red");
+      button3.classList.remove("red");
+    })
+
+    button2.addEventListener("click",() => {
+      button2.classList.add("red");
+      button1.classList.remove("red");
+      button3.classList.remove("red");
+    })
+
+    button3.addEventListener("click",() => {
+      button3.classList.add("red");
+      button1.classList.remove("red");
+      button2.classList.remove("red");
+    })
+
+
   });
   </script>
 </head>
