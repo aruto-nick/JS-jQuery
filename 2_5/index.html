@@ -7,6 +7,29 @@
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>  <script>
   $(function(){
     // ここに処理を記述
+    let clickedButton = document.getElementById("button");
+
+    let changedBox = document.getElementById("box"); 
+
+    clickedButton.addEventListener("click", ()=>{
+      const inputElement = document.getElementById("value");
+      const inputText = Number(inputElement.value);
+
+      changedBox.classList.remove("red","green","blue");
+
+      if (inputText === 1){
+        changedBox.classList.add("red");
+      }else if(inputText === 2){
+        changedBox.classList.add("green");
+      }else if(inputText === 3){
+        changedBox.classList.add("blue");
+      }
+
+      console.log(changedBox);
+      console.log(inputText);
+      console.log(changedBox.className);
+    });
+
   });
   </script>
 </head>
